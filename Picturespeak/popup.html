@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 15px;
+      font-family: 'Microsoft YaHei', sans-serif;
+    }
+    h3 {
+      color: #4285f4;
+      margin-top: 0;
+    }
+    p {
+      color: #5f6368;
+    }
+    .status {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #e8f0fe;
+      border-radius: 4px;
+    }
+    button {
+      margin-top: 10px;
+      background-color: #4285f4;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #3367d6;
+    }
+  </style>
+</head>
+<body>
+  <h3>Picturespeak</h3>
+  <p>已为当前网页图片生成语音描述</p>
+  <div class="status" id="status">
+    Analyzing page images...
+  </div>
+  <div class="controls">
+    <button id="toggleBtn">Pause</button>
+    <select id="languageSelect" style="margin-top: 10px; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
+      <option value="en">English</option>
+      <option value="zh">中文</option>
+    </select>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
